@@ -373,7 +373,7 @@ Get the headline AI Search Visibility (AISV) metrics for a project's brand: how 
 Get the per-prompt AI Search Visibility (AISV) breakdown for a project's brand: for each tracked prompt, how the user's brand ranks, which brands were found, sentiment, sentiment keywords (positive/negative) and search intents.
 
 - Required: `project_id` (string)
-- Optional: `start_date`, `end_date`, `provider`
+- Optional: `start_date`, `end_date`, `provider`, `prompt_text`, `topic`, `language`, `loc_id`
 
 ### brand_prompt_answer
 
